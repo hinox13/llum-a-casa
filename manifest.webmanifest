@@ -1,0 +1,9 @@
+{
+  "name": "Llum",
+  "short_name": "Llum",
+  "lang": "es",
+  "start_url": "./",
+  "display": "fullscreen",
+  "background_color": "#0b1017",
+  "icons": [{ "src": "bolt.svg", "type": "image/svg+xml", "sizes": "any" }]
+}
